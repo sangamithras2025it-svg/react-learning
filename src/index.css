@@ -1,5 +1,56 @@
-.dl
-{
-    background-color: black;
-    color: white;
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #17211d;
+  background: #f8f8f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --ink: #17211d;
+  --muted: #68756e;
+  --green: #1d6449;
+  --green-dark: #154b37;
+  --green-soft: #e7f1eb;
+  --paper: #f8f8f5;
+  --line: #e5e9e3;
+  --shadow-card: 0 18px 55px rgba(27, 45, 35, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--paper);
+}
+
+body,
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+button,
+a,
+input,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: #cde2d2;
+  color: var(--ink);
 }
